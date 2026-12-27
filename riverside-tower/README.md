@@ -2,9 +2,11 @@
 
 **Pausa en el segundo 12.** Desde la calle, el polvo tapa casi toda la fachada. Desde el aire puedes ver hasta dónde llega la nube. Desde la azotea todavía se distinguen las ventanas de los últimos pisos.
 
-[**Descargar el ZIP · 33 MB**](https://github.com/IngAlejandrodcb/claude-videos/archive/refs/tags/riverside-tower-v2.zip)　·　[Ver el tráiler · 20 s](https://raw.githubusercontent.com/IngAlejandrodcb/claude-videos/main/riverside-tower/media/riverside-tower.mp4)
+[**Descargar el ZIP · 33 MB**](https://github.com/IngAlejandrodcb/claude-videos/archive/refs/tags/riverside-tower-v2.zip) · [Ver el tráiler · 20 s](https://raw.githubusercontent.com/IngAlejandrodcb/claude-videos/main/riverside-tower/media/riverside-tower.mp4)
 
 ![La misma torre ficticia en el segundo 12 de la simulación, vista desde la calle, desde el aire y desde una azotea.](tres-camaras.jpg)
+
+¿Qué toma te parece más real? [Cuéntamelo en X](https://x.com/909286986753695749/status/2137025204542931264).
 
 ## Pruébalo
 
