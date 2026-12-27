@@ -1,12 +1,14 @@
 # Riverside Tower · V2
 
-**Pausa en el segundo 12.** Desde la calle, el polvo tapa casi toda la fachada. Desde el aire se ve cómo cruza la manzana. En la azotea todavía puedes seguir la caída del último piso.
+**Pausa en el segundo 12.** Desde la calle, el polvo tapa casi toda la fachada. Desde el aire puedes ver hasta dónde llega la nube. Desde la azotea todavía se distinguen las ventanas de los últimos pisos.
+
+[**Descargar el ZIP · 33 MB**](https://github.com/IngAlejandrodcb/claude-videos/archive/refs/tags/riverside-tower-v2.zip)　·　[Ver el tráiler · 20 s](https://raw.githubusercontent.com/IngAlejandrodcb/claude-videos/main/riverside-tower/media/riverside-tower.mp4)
 
 ![La misma torre ficticia en el segundo 12 de la simulación, vista desde la calle, desde el aire y desde una azotea.](tres-camaras.jpg)
 
 ## Pruébalo
 
-[**Descarga el ZIP**](https://github.com/IngAlejandrodcb/claude-videos/archive/refs/heads/main.zip), descomprímelo y abre el archivo `riverside-tower/index.html` en tu navegador. El HTML pesa 43,9 MB y contiene todo lo necesario para funcionar sin conexión.
+Descomprime el ZIP de la [versión 2](https://github.com/IngAlejandrodcb/claude-videos/releases/tag/riverside-tower-v2) y abre el archivo `riverside-tower/index.html` en tu navegador. El HTML pesa 43,9 MB y contiene todo lo necesario para funcionar sin conexión.
 
 1. Pulsa **Espacio** para pausar y luego **5** para saltar al segundo 12.
 2. Pulsa **C** y elige **Street level**, **Aerial** o **Rooftop**. El reloj queda detenido mientras cambias de cámara.
